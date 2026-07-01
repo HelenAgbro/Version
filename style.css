@@ -1,0 +1,30 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.inner-container {
+  background: #f4f4f4;
+  padding: 20px;
+  border-radius: 5px;
+}
+
+h1 {
+  color: #333;
+}
+
+p {
+  color: #666;
+}
